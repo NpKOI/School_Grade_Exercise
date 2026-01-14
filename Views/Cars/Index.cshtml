@@ -1,0 +1,22 @@
+﻿@model IEnumerable<GradeCats1.Models.Car>
+
+<h2>Моите коли</h2>
+
+<a asp-action="Create">Добави кола</a>
+
+<table class="table">
+    <tr>
+        <th>Марка</th>
+        <th>Модел</th>
+        <th>Година</th>
+    </tr>
+
+    @foreach (var car in Model)
+    {
+        <tr>
+            <td>@car.Brand</td>
+            <td>@car.Model</td>
+            <td>@car.Year</td>
+        </tr>
+    }
+</table>
